@@ -28,6 +28,7 @@ v4 breaks that coupling. Submission returns a request ID immediately; grading ha
 ## How v4 works
 
 
+<img width="1092" height="650" alt="image" src="https://github.com/user-attachments/assets/64db9596-f21b-4a5d-910e-5c0134df494e" />
 
 
 
@@ -96,7 +97,7 @@ Polling interval is the other lever. Shorter intervals cut perceived latency but
 | `src/filecalls.c/.h` | Length-prefixed file transfer over a stream socket |
 | `src/queuecalls.c/.h` | Circular queue shared between accept loop and workers |
 | `src/loadtest.sh` | Concurrent load generator and timing harness |
-| `FinalDECSPresentation.pdf` | Slides covering all four versions and results |
+
 
 ## Design notes
 
